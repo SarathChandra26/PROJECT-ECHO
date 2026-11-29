@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Runtime SQLite, saved checkpoints & logs (keep directory structure)
+*.log
+backend/database/*.db*
+backend/saved_models/*.pt
+backend/saved_models/echo_lstm_metadata.json
